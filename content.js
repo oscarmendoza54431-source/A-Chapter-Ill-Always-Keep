@@ -299,7 +299,7 @@ const websiteContent = {
       "I feel Relieved and it was the Best and Saddest feeling I've ever felt in my entire life.\nI felt some hope and i'll try my best para aayos ko pa yung sarili ko. \ni leaned on you until the end.\nNow I'm Free, Thank you for telling me Everyting",
       "after we broke up you promised and assured me na nag fofocus kalang sa sarili mo and you'll heal properly. umiyak ka and told me sa call na:",
       {
-        "quote": "\"I'm Sorry, Dahil sa pagiging emotional ko tinapon ko yung gift ko sayo. :(""
+        quote: "\"I'm Sorry, Dahil sa pagiging emotional ko tinapon ko yung gift ko sayo. :("
       },
       "And now you already found someone, make sure na maayos yan ahh.\nmake sure na you really know him.\nBe aware ka florina, Be Aware.",
       "Lagi mo iingatan yung sarili mo.\ntho grieved sa love na hindi naman pala totoo. Still, it gave me Happiness.\nNow we are even na.\nThe girl i know is kind, Caring, Loyal, and Clumsy.\n And after those months you are the same girl, just with another man \ntotoo ba talaga yung pagmamahal na binigay mo saken? i guess we'll never know HAHAHA.",
