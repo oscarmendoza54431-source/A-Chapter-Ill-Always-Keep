@@ -64,7 +64,7 @@ const websiteContent = {
     label: "A note:",
     title: "Before You Begin",
     text: [
-      "Merry Christmas, Happy New Year and Advanced Happy 24th Birthday mahal, Anyways, I made this little memory book because there are so many things about us that I don't want to leave unsaid. I wanted to put together some of the moments we shared, from how we first met to the memories I still look back on.",
+      "Merry Christmas, Happy New Year and Advanced Happy 24th Birthday mahal, Anywaysss, I made this little memory book because there are so many things about us that I don't want to leave unsaid. I wanted to put together some of the moments we shared, from how we first met to the memories I still look back on.",
       "As you go through these pages, you'll see stories about our silly moments, our everyday calls, the times we spent together, and even the future we once imagined. Some might make you smile, while others might bring back memories we haven't thought about in a long time.",
       "I'm not making this to change anything or to ask for another chance. I just wanted to give our story a place where it can be remembered, with all the good moments, the mistakes, and everything in between.",
       "So, take your time going through it. You don't have to feel anything in particular, and you don't have to respond afterward. I just hope you can see how much those moments meant to me.",
