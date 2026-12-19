@@ -294,16 +294,16 @@ const websiteContent = {
   decemberLetter: {
     id: "december",
     theme: "december",
-    date: "December 10, 2026",
+    date: "December 19, 2026",
     letter: [
-      "I feel betrayed and it was the worst feeling I've ever felt in my entire life.\nI'm lost and trying my best para ayusin yung mga maling nagawa ko. \nalam mo na i have nothing to lean on except you.\nNag break tayo dahil wala ako kinampihan na side kasi i feel pity sa kaaway niyo na buntis and lalaki na single mom just because sa guy na pinag aagawan ng girl nayun and ng friend mo.",
+      "I feel Relieved and it was the Best and Saddest feeling I've ever felt in my entire life.\nI felt some hope and i'll try my best para aayos ko pa yung sarili ko. \ni leaned on you until the end.\nNow I'm Free, Thank you for telling me Everyting",
       "after we broke up you promised and assured me na nag fofocus kalang sa sarili mo and you'll heal properly. umiyak ka and told me sa call na:",
       {
-        "quote": "\"hindi ko alam kung ilang buwan aabutin before ako makamove on siguro few years kasi kay ian 8 months before ako maka move on, peend.ngayon gusto ko na talaga itigil lahat. don't worry wala akong kausap aside sa friends ko and iingatan ko sarili ko \""
+        "quote": "\"I'm Sorry, Dahil sa pagiging emotional ko tinapon ko yung gift ko sayo. :(""
       },
-      "And yet you already found someone before pa tayo matapos and senior pa ng kapatid mo.\nYou know him na kahit nung tayo pa.\nAware ka florina, Aware ka.",
-      "All this time akala ko genuine yung meron saten.\ni grieved sa love na hindi naman pala totoo.\nBakit moko pinilit na mag stay dati kung ikaw din pala yung bibitaw?\nThe girl i know is kind, Caring, Loyal, and Clumsy.\nPero after ko malaman lahat ina ask ko sarili ko kung \ntotoo ba talaga yung pagmamahal na binigay mo saken.",
-      "I created a lot of videos na i kakabit ko sana sa website na toh.\nI travelled alone mag isa and created mini vlogs para lang alam mo kung ano yung life ko lately after ng cut off.\nPero i didn't attached it na kasi i see no purpose in it anymore, im hurt pero ako rin naman nagsabi na find a better man if ever so i understand.\nI hope you'll find the love you always wanted.\nAnd i hope na masaya ka.\nI hate you, Thank you, & I loved you Florina."
+      "And now you already found someone, make sure na maayos yan ahh.\nmake sure na you really know him.\nBe aware ka florina, Be Aware.",
+      "Lagi mo iingatan yung sarili mo.\ntho grieved sa love na hindi naman pala totoo. Still, it gave me Happiness.\nNow we are even na.\nThe girl i know is kind, Caring, Loyal, and Clumsy.\n And after those months you are the same girl, just with another man \ntotoo ba talaga yung pagmamahal na binigay mo saken? i guess we'll never know HAHAHA.",
+      "I created a lot of videos na i kakabit ko sana sa website na toh.\nI travelled alone mag isa and created mini vlogs para lang alam mo kung ano yung life ko lately after ng cut off.\nPero i didn't attached it na kasi i see no purpose in it anymore, im hurt pero ako rin naman nagsabi na find a better man if ever na makahanap ka, so i understand.\nI hope you'll find the love you always wanted.\nAnd i hope na maging mas masaya ka.\nI hated you, Thank you, & I will always love you Florina."
     ]
   },
 
