@@ -252,7 +252,7 @@ const websiteContent = {
       label: "This Song Reminds me of you.",
       disc: "assets/images/epilogue/palayo.jpg",   // <- put your picture here (a square photo works best)
       discAlt: "The picture on the music box disc",
-      song: "assets/music/palayo-sa-mundo.mp3"
+      song: "assets/music/lifetime-ben&ben.mp3"
     },
     photos: []
   },
